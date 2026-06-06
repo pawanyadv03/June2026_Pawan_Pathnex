@@ -1,0 +1,19 @@
+----------------------------------------
+----------------------------------------
+# What I did today
+# 1 hour Types of cloud service model 
+# 30 min Pricing Model
+# 30 min Security Groups only main Points
+# 30 min FinOps
+# 30 min Autoscaling
+# 30 min Type of instance family
+# 30 min IAM Role
+# 30 min VPC
+# 1 hour Net Gatway, Internet Gatway
+# 30 min storage services-S3 vs EBS VS EFS
+
+## Tomorrow's Task
+# Revise all Linux command, Revise Network concepts, Revise AWS services
+# 1 hour coding
+# 1 hour English reading
+# 1 hour aws Quesion Paper reading 

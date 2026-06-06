@@ -1,0 +1,16 @@
+----------------------------------------
+----------------------------------------
+# What I did today
+# 1 hour Revision Linux, Git setup
+# 1 hour chatting with Chat GPT and Gemini for interview questions.
+# 1 hour coding
+# 1 hour English reading/speaking
+# 1 hour completed Git Quesion Paper
+# 2 hour installed mobaxterm and terminus, tried to login and create EC2 instance, Explored Aws console.
+
+
+## Tomorrow's Task
+# Basic Networking concepts
+# 1 hour coding
+# 1 hour English reading/Speaking
+# What is IP and its type,CIDR, IP Range
